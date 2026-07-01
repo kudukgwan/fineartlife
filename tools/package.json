@@ -1,0 +1,11 @@
+{
+  "name": "fineart-main-images",
+  "private": true,
+  "type": "commonjs",
+  "version": "1.0.0",
+  "dependencies": {
+    "@fontsource/noto-serif-kr": "^5.1.0",
+    "playwright": "^1.49.1",
+    "pretendard": "^1.3.9"
+  }
+}
